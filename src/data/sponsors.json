@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "TechCorp Solutions",
+    "logo": "https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "tier": "Platinum",
+    "website": "https://techcorp.com",
+    "description": "Leading technology solutions provider"
+  },
+  {
+    "id": 2,
+    "name": "InnovateLab",
+    "logo": "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "tier": "Gold",
+    "website": "https://innovatelab.com",
+    "description": "Innovation and research laboratory"
+  },
+  {
+    "id": 3,
+    "name": "CloudFirst Inc",
+    "logo": "https://images.pexels.com/photos/3861943/pexels-photo-3861943.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "tier": "Gold",
+    "website": "https://cloudfirst.com",
+    "description": "Cloud infrastructure specialists"
+  },
+  {
+    "id": 4,
+    "name": "DevTools Pro",
+    "logo": "https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "tier": "Silver",
+    "website": "https://devtools.com",
+    "description": "Professional development tools"
+  },
+  {
+    "id": 5,
+    "name": "StartupHub",
+    "logo": "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "tier": "Silver",
+    "website": "https://startuphub.com",
+    "description": "Supporting innovative startups"
+  },
+  {
+    "id": 6,
+    "name": "CodeAcademy Plus",
+    "logo": "https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "tier": "Bronze",
+    "website": "https://codeacademy.com",
+    "description": "Online coding education platform"
+  }
+]

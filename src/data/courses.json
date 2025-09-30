@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "title": "Full Stack Web Development",
+    "description": "Master modern web development with React, Node.js, and MongoDB",
+    "instructor": "Sarah Johnson",
+    "duration": "12 weeks",
+    "level": "Intermediate",
+    "students": 1250,
+    "rating": 4.8,
+    "price": "$299",
+    "image": "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "tags": ["React", "Node.js", "MongoDB", "JavaScript"]
+  },
+  {
+    "id": 2,
+    "title": "Python for Data Science",
+    "description": "Learn Python programming and data analysis with pandas, numpy, and matplotlib",
+    "instructor": "Dr. Michael Chen",
+    "duration": "8 weeks",
+    "level": "Beginner",
+    "students": 2100,
+    "rating": 4.9,
+    "price": "$199",
+    "image": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "tags": ["Python", "Data Science", "Machine Learning", "Analytics"]
+  },
+  {
+    "id": 3,
+    "title": "Mobile App Development with React Native",
+    "description": "Build cross-platform mobile applications using React Native",
+    "instructor": "Alex Rodriguez",
+    "duration": "10 weeks",
+    "level": "Advanced",
+    "students": 850,
+    "rating": 4.7,
+    "price": "$349",
+    "image": "https://images.pexels.com/photos/147413/twitter-facebook-together-exchange-of-information-147413.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "tags": ["React Native", "Mobile Development", "iOS", "Android"]
+  },
+  {
+    "id": 4,
+    "title": "DevOps and Cloud Computing",
+    "description": "Master DevOps practices with AWS, Docker, and Kubernetes",
+    "instructor": "Emma Thompson",
+    "duration": "14 weeks",
+    "level": "Advanced",
+    "students": 650,
+    "rating": 4.6,
+    "price": "$399",
+    "image": "https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "tags": ["AWS", "Docker", "Kubernetes", "DevOps"]
+  },
+  {
+    "id": 5,
+    "title": "UI/UX Design Fundamentals",
+    "description": "Learn design principles, user research, and prototyping with Figma",
+    "instructor": "David Park",
+    "duration": "6 weeks",
+    "level": "Beginner",
+    "students": 1800,
+    "rating": 4.8,
+    "price": "$149",
+    "image": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "tags": ["UI/UX", "Design", "Figma", "Prototyping"]
+  },
+  {
+    "id": 6,
+    "title": "Cybersecurity Essentials",
+    "description": "Understand security fundamentals and ethical hacking techniques",
+    "instructor": "Lisa Wang",
+    "duration": "9 weeks",
+    "level": "Intermediate",
+    "students": 750,
+    "rating": 4.7,
+    "price": "$279",
+    "image": "https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "tags": ["Cybersecurity", "Ethical Hacking", "Network Security", "Privacy"]
+  }
+]

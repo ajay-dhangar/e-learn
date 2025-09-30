@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Visual Studio Code",
+    "category": "Code Editor",
+    "description": "Free source-code editor made by Microsoft for Windows, Linux and macOS",
+    "logo": "https://images.pexels.com/photos/11035471/pexels-photo-11035471.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "link": "https://code.visualstudio.com/",
+    "tags": ["Editor", "IDE", "Microsoft", "Free"]
+  },
+  {
+    "id": 2,
+    "name": "React",
+    "category": "Frontend Framework",
+    "description": "A JavaScript library for building user interfaces",
+    "logo": "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "link": "https://reactjs.org/",
+    "tags": ["JavaScript", "Frontend", "Library", "Component-based"]
+  },
+  {
+    "id": 3,
+    "name": "Node.js",
+    "category": "Runtime Environment",
+    "description": "JavaScript runtime built on Chrome's V8 JavaScript engine",
+    "logo": "https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "link": "https://nodejs.org/",
+    "tags": ["JavaScript", "Backend", "Runtime", "Server"]
+  },
+  {
+    "id": 4,
+    "name": "Docker",
+    "category": "Containerization",
+    "description": "Platform for developing, shipping, and running applications in containers",
+    "logo": "https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "link": "https://www.docker.com/",
+    "tags": ["DevOps", "Containers", "Deployment", "Infrastructure"]
+  },
+  {
+    "id": 5,
+    "name": "MongoDB",
+    "category": "Database",
+    "description": "Document-oriented NoSQL database program",
+    "logo": "https://images.pexels.com/photos/147413/twitter-facebook-together-exchange-of-information-147413.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "link": "https://www.mongodb.com/",
+    "tags": ["Database", "NoSQL", "Document", "Scalable"]
+  },
+  {
+    "id": 6,
+    "name": "Figma",
+    "category": "Design Tool",
+    "description": "Web-based vector graphics editor and prototyping tool",
+    "logo": "https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "link": "https://www.figma.com/",
+    "tags": ["Design", "Prototyping", "Collaboration", "UI/UX"]
+  }
+]
